@@ -2,7 +2,7 @@ Welcome to the roycobot wiki!
 
 # Algemeen
 
-| TABEL                  |
+| topic  |               |
 |--------|---------------|
 | SSID   | Robocup       |
 | PASS   | HLCZqT2hKN    |
