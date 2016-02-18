@@ -1,29 +1,29 @@
 #Groepsverdeling
 ## Rijden & Grijpen
-* Glenn
+* **Glenn**
 * Sven
 * Yoran
 * Olivier
 
 ## Infrarood
-* Glenn
+* **Glenn**
 * Sven
 * Yoran
 * Olivier
 
 ## Visie
-* Chris
+* **Chris**
 * Micheal
 * Roy
 * Rutger
 ## Communicatie
-* Yentl
+* **Yentl**
 * Jannick
 * Anthony
 
 ## Path planning
-* Matthias
+* **Matthias**
 * Stephane
 
 ## OS (opencv en ROS jade)
-* Matthias
+* **Matthias**
