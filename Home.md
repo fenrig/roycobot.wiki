@@ -19,3 +19,9 @@ Welcome to the roycobot wiki!
 3. Communicatie (tussen de verschillende robots)
 4. Infrarood
 5. Path Planning
+
+# Relevante links
+1. http://wiki.ros.org/jade/Installation/Arch
+2. http://wiki.ros.org/ROS/Tutorials/
+3. https://wiki.archlinux.org/index.php/Connman
+4. http://sigrok.org/api/libserialport/unstable/a00005.html
