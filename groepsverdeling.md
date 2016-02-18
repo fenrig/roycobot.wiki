@@ -16,6 +16,7 @@
 * Micheal
 * Roy
 * Rutger
+
 ## Communicatie
 * **Yentl**
 * Jannick
