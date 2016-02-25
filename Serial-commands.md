@@ -1,3 +1,5 @@
+# Linux device
+> /dev/ttyUSB0
 # Commando's
 'm\r' show menu
 
