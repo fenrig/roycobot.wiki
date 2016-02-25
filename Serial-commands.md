@@ -19,4 +19,4 @@
 
 'u\r' read distance sensor
 
-** vergeet de carriage return na elk commando niet (/r) **
+**vergeet de carriage return na elk commando niet (/r)**
