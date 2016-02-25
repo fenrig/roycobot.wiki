@@ -2,7 +2,13 @@
 
 commando's staan op lijn 50 bij de list **cmds** (bestaat uit een 2de list die bestaat uit commando en timeout)
 
-Neemt foto's (in de huidige dir) **van 0.jpeg tot oneindig**
+Neemt foto's (in de huidige dir) **van 0.jpeg tot oneindig.jpeg**, maar stopt zodra de commando lijst (met bijhorende timeouts is afgewerkt)
+
+
+Met behulp van volgend commando kunnen de fotos gekopieerd worden naar de computer waarop je werkt (client):
+> scp <user>@<adres (ip)>:<location on remote> <location on client>
+
+> scp alarm@192.168.1.99:driveandcapture/*.jpeg .
 
 ```python
 # Import the parts we need from SimpleCV
