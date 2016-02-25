@@ -6,9 +6,10 @@ Neemt foto's (in de huidige dir) **van 0.jpeg tot oneindig.jpeg**, maar stopt zo
 
 
 Met behulp van volgend commando kunnen de fotos gekopieerd worden naar de computer waarop je werkt (client):
-> scp <user>@<adres (ip)>:<location on remote> <location on client>
-
-> scp alarm@192.168.1.99:driveandcapture/*.jpeg .
+```
+scp <user>@<adres (ip)>:<location on remote> <location on client>
+scp alarm@192.168.1.99:driveandcapture/*.jpeg .
+```
 
 ```python
 # Import the parts we need from SimpleCV
