@@ -1,6 +1,8 @@
 # Linux device
 > /dev/ttyUSB0
 
+met een baudrate van 38400
+
 # Commando's
 'm\r' show menu
 
