@@ -9,6 +9,7 @@
 
 'g [0 open/1close]\r' servo open close 
 > g 1
+
 > g 2
 
 'q left right\r' - speed left [-100;100] & speed right [-100;100]
