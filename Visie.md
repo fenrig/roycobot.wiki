@@ -5,7 +5,7 @@ kan op 1 seconde:
 Camera heeft ruwweg 1 sec nodig om te initialiseren (char device openen en height en width instellen)
 
 ''''
-# Import the parts we need from SimpleCV
+        # Import the parts we need from SimpleCV
 	from SimpleCV import Camera, VideoStream
 	 
 	# This import is just to create the video (if you want to do something meanwhile)
