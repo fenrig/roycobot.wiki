@@ -2,6 +2,7 @@
 kan op 1 seconde:
 * max 8 frames maken (en opslagen) op 640*480 pixels
 * max 32 frames maken (en opslagen) op 320*240 pixels
+
 Camera heeft ruwweg 1 sec nodig om te initialiseren (char device openen en height en width instellen)
 
 ```python
