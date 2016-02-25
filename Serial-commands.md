@@ -14,6 +14,7 @@
 
 'q left right\r' - speed left [-100;100] & speed right [-100;100]
 > q 100 100
+
 > q -100 -100
 
 'u\r' read distance sensor
