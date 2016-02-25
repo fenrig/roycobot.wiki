@@ -48,16 +48,6 @@ def main(cameraNumber, camWidth, camHeight):
 
 	exit(1)
  
- 
-def saveFilmToDisk(bufferName, outname):
-	# construct the encoding arguments
-	params = " -i {0} {1}".format(bufferName,outname)
-
- 
-	# run avconv to compress the video since ffmpeg is deprecated (going to be).
-	call('ffmpeg'+params,shell=True)
- 
- 
 if __name__ == '__main__':
 	HELP_MSG = '''record.py [options]
  
